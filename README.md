@@ -73,7 +73,7 @@ A premium website for a Ukrainian accountant with 20+ years of experience. Visit
 
 **Артур Скалацький, розробник продуктів.** Доводжу ідею до живого продукту: програма для ПК, сайт, сервер, Telegram-бот, оплати й підтримка. Усе це проєктую, роблю й запускаю сам.
 
-- **GameBlocker** блокує всі ігри на ПК на обраний час; достроково розблокувати може лише довірена людина або підтримка. [Завантажити для Windows](https://getgameblocker.com/uk/)
+- **GameBlocker** блокує всі ігри на ПК на обраний час; достроково розблокувати може лише довірена людина або підтримка. [Відкрити сайт](https://getgameblocker.com/uk/)
 - **Бухгалтерія.** Преміальний сайт для бухгалтера з калькуляторами податків, заявками в Telegram і закритою панеллю. [Відкрити сайт](https://buhgalter-sk.com/)
 
 📬 Пишіть: Telegram [@FaskalOPS](https://t.me/FaskalOPS) · [skalatskiyaa@gmail.com](mailto:skalatskiyaa@gmail.com) · Портфоліо: [ska229.github.io](https://ska229.github.io/?lang=uk)
