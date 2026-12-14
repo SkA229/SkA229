@@ -35,7 +35,7 @@ Locks every video game on a PC for the time you choose. No “just five more min
 - **Unlock in ~3 seconds.** Support approves the request in Telegram or the web dashboard, and the server sends a signed unlock.
 - **Trusted person, browser extension, schedules, Pomodoro, statistics.** The app speaks 4 languages.
 
-**▶ [Download for Windows](https://getgameblocker.com/)** · **[Website](https://getgameblocker.com/)**
+**▶ [Open website](https://getgameblocker.com/)**
 
 `C# / .NET` `WPF` `Windows Service` `ASP.NET Core` `PostgreSQL` `Docker` `Telegram Bot API` `ECDSA`
 
